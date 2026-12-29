@@ -1,0 +1,9 @@
+{
+  "name": "MyFit \u2014 Your personal fitness space",
+  "short_name": "MyFit",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8fb",
+  "theme_color": "#c96f91",
+  "description": "A private, personal workout generator and tracker."
+}
